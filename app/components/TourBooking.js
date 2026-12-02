@@ -37,7 +37,7 @@ const validate = (step, booking) => {
     }
     const count = Number(booking.people);
     if (!booking.people || Number.isNaN(count) || count < 1 || count > 10) {
-      errors.people = "1–10 people";
+      errors.people = "1-10 people";
     }
   }
 
@@ -201,7 +201,7 @@ export default function TourBooking() {
               }}
               className="rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-sm font-semibold px-5 py-2.5 transition cursor-pointer"
             >
-              ← Буцах
+              ← Back
             </button>
           ) : (
             <div />
@@ -211,7 +211,7 @@ export default function TourBooking() {
             type="submit"
             className="rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-6 py-2.5 transition cursor-pointer"
           >
-            {step === 3 ? "Захиалах ✓" : "Дараах →"}
+            {step === 3 ? "Order ✓" : "Next →"}
           </button>
         </div>
       </form>
