@@ -63,7 +63,7 @@ export default function StepTraveler({
             htmlFor="people"
             className="block text-sm font-semibold text-slate-700"
           >
-            People count (1–10)
+            People count (1-10)
           </label>
           <input
             id="people"
